@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files (large files)
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Power BI
+*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Cache
+.cache/git init
